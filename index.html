@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kauã Almeida · Desenvolvedor de software</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="icon-download" viewBox="0 0 24 24">
+      <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24">
+      <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.38 7.86 10.9.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+    </symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24">
+      <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="#topo" aria-label="Kauã Almeida">&lt;Kauã Almeida<span>/&gt;</span></a>
+
+      <nav class="site-nav" aria-label="Principal">
+        <a href="#sobre">Sobre</a>
+        <a class="nav-optional" href="#experiencias">Experiências</a>
+        <a class="nav-optional" href="#projetos">Projetos</a>
+        <a class="nav-optional" href="#stack">Tech Stack</a>
+        <a href="#contato">Contato</a>
+        <a class="cv-link" href="curriculo.pdf" download>
+          <svg class="icon" aria-hidden="true"><use href="#icon-download"/></svg>cv
+        </a>
+      </nav>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="topo">
+
+    <section class="hero">
+      <div class="wrap">
+        <span class="hero-badge fade-up" style="--delay: .1s">disponível para novos projetos</span>
+        <p class="hero-greeting">&gt; hello_world</p>
+
+        <h1 class="hero-title" aria-label="Kauã Almeida, Desenvolvedor Full Stack">
+          <span class="hero-name" id="hero-name" aria-hidden="true"></span>
+          <span class="hero-role">Desenvolvedor Full Stack</span>
+        </h1>
+
+        <p class="hero-description fade-up" style="--delay: 2.1s">
+          Crio produtos digitais rápidos, bonitos e úteis — do design de APIs REST ao front-end.
+          Atualmente na <b>TechNova Soluções</b>, com <b>React</b> e <b>Node.js</b>.
+        </p>
+
+        <div class="hero-actions fade-up" style="--delay: 2.3s">
+          <a class="btn btn--primary" href="#projetos">ver_projetos()</a>
+          <a class="btn btn--outline" href="#contato">contato()</a>
+          <a class="btn btn--ghost" href="curriculo.pdf" download>
+            <svg class="icon" aria-hidden="true"><use href="#icon-download"/></svg>curriculo.pdf
+          </a>
+        </div>
+
+        <div class="hero-social fade-up" style="--delay: 2.5s">
+          <a href="https://github.com/kauaalmeida" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/kauaalmeida" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+
+      <section class="about" id="sobre">
+        <div class="about-heading">
+          <p class="section-number">01.</p>
+          <h2 class="about-title">Sobre Mim</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="about-lead">
+              Sou desenvolvedor com experiência em <b>front-end</b> e <b>back-end</b>, e gosto de
+              transformar ideias em aplicações que resolvem <b>problemas reais</b>.
+            </p>
+            <p>
+              Comecei a programar ainda na escola, criando pequenos jogos, e desde então nunca parei de
+              aprender. Hoje trabalho principalmente com o ecossistema <b>JavaScript</b>, sempre buscando
+              código limpo, boas práticas e uma ótima experiência para quem usa. Fora do código, curto
+              música, games e trocar ideias com a comunidade tech.
+            </p>
+            <ul class="highlights">
+              <li>React e Node.js no dia a dia</li>
+              <li>APIs REST e performance em sistemas com milhares de usuários</li>
+              <li>Acessibilidade e experiência do usuário</li>
+              <li>Código limpo e boas práticas</li>
+            </ul>
+          </div>
+
+          <div class="about-code" role="img"
+               aria-label="Resumo em código: Kauã Almeida, Desenvolvedor Full Stack na TechNova Soluções desde 2021">
+            <div class="code-bar">
+              <span class="code-dot"></span><span class="code-dot"></span><span class="code-dot"></span>
+              <span class="code-filename">sobre.ts</span>
+            </div>
+          <pre><code><span class="code-keyword">const</span> dev <span class="code-punct">=</span> <span class="code-punct">{</span>
+            <span class="code-key">nome</span><span class="code-punct">:</span> <span class="code-string">"Kauã Almeida"</span><span class="code-punct">,</span>
+            <span class="code-key">cargo</span><span class="code-punct">:</span> <span class="code-string">"Desenvolvedor Full Stack"</span><span class="code-punct">,</span>
+            <span class="code-key">empresa</span><span class="code-punct">:</span> <span class="code-string">"TechNova Soluções"</span><span class="code-punct">,</span>
+            <span class="code-key">desde</span><span class="code-punct">:</span> <span class="code-value">2021</span><span class="code-punct">,</span>
+            <span class="code-key">foco</span><span class="code-punct">: [</span>
+              <span class="code-string">"Front-end"</span><span class="code-punct">,</span> <span class="code-string">"Back-end"</span><span class="code-punct">,</span>
+              <span class="code-string">"APIs"</span><span class="code-punct">,</span> <span class="code-string">"Performance"</span>
+            <span class="code-punct">],</span>
+            <span class="code-key">stack</span><span class="code-punct">: [</span><span class="code-string">"React"</span><span class="code-punct">,</span> <span class="code-string">"Node.js"</span><span class="code-punct">],</span>
+            <span class="code-key">fora_do_codigo</span><span class="code-punct">: [</span><span class="code-string">"música"</span><span class="code-punct">,</span> <span class="code-string">"games"</span><span class="code-punct">],</span>
+            <span class="code-key">disponível</span><span class="code-punct">:</span> <span class="code-value">true</span><span class="code-punct">,</span>
+          <span class="code-punct">}</span></code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experiencias">
+        <h2 class="section-title"><span class="section-number">02.</span>Experiências</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <time class="timeline-period">2024 – atual</time>
+            <div>
+              <h3 class="timeline-role">Desenvolvedor Full Stack <small>TechNova Soluções</small></h3>
+              <p>Desenvolvimento de aplicações web com React e Node.js, criação de APIs REST e melhoria de performance em sistemas com milhares de usuários.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <time class="timeline-period">2022 – 2024</time>
+            <div>
+              <h3 class="timeline-role">Desenvolvedor Front-end <small>Agência Pixel</small></h3>
+              <p>Criação de sites e landing pages responsivas para clientes de diversos setores, com foco em acessibilidade e experiência do usuário.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <time class="timeline-period">2021 – 2022</time>
+            <div>
+              <h3 class="timeline-role">Estagiário de Desenvolvimento <small>StartLab</small></h3>
+              <p>Apoio na manutenção de sistemas internos, testes automatizados e documentação técnica.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section" id="projetos">
+        <h2 class="section-title"><span class="section-number">03.</span>Projetos</h2>
+
+        <ul class="projects">
+          <li class="project">
+            <h3 class="project-name">FinControl</h3>
+            <p>App de controle financeiro pessoal com gráficos e metas mensais.</p>
+            <div class="project-stack">React, TypeScript, Supabase</div>
+          </li>
+          <li class="project">
+            <h3 class="project-name">TaskFlow</h3>
+            <p>Gerenciador de tarefas em equipe com quadros estilo kanban em tempo real.</p>
+            <div class="project-stack">Next.js, Node.js, PostgreSQL</div>
+          </li>
+          <li class="project">
+            <h3 class="project-name">WeatherNow</h3>
+            <p>Painel de previsão do tempo com busca por cidade e mapas interativos.</p>
+            <div class="project-stack">JavaScript, API REST, CSS</div>
+          </li>
+          <li class="project">
+            <h3 class="project-name">ShopLite</h3>
+            <p>E-commerce enxuto com carrinho, pagamentos e painel administrativo.</p>
+            <div class="project-stack">React, Python, Django</div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="stack">
+        <h2 class="section-title"><span class="section-number">04.</span>Tech Stack</h2>
+
+        <dl class="stack">
+          <div class="stack-group">
+            <dt>Linguagens</dt>
+            <dd><span>JavaScript</span><span>TypeScript</span><span>Python</span><span>Java</span><span>SQL</span></dd>
+          </div>
+          <div class="stack-group">
+            <dt>Interface</dt>
+            <dd><span>React</span><span>HTML</span><span>CSS</span><span>Tailwind</span></dd>
+          </div>
+          <div class="stack-group">
+            <dt>Servidor e dados</dt>
+            <dd><span>Node.js</span><span>PostgreSQL</span></dd>
+          </div>
+          <div class="stack-group">
+            <dt>Ferramentas</dt>
+            <dd><span>Git</span></dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="section" id="contato">
+        <h2 class="section-title"><span class="section-number">05.</span>Contato</h2>
+
+        <div class="contact">
+          <a class="contact-link" href="https://www.linkedin.com/in/kauaalmeida" target="_blank" rel="noopener">
+            <strong>in/kauaalmeida</strong><span>LinkedIn</span>
+          </a>
+          <a class="contact-link" href="https://github.com/kauanorris" target="_blank" rel="noopener">
+            <strong>https://github.com/kauanorris</strong><span>GitHub</span>
+          </a>
+          <button class="contact-link" type="button" id="copy-phone" data-phone="+55 (41) 99823-5166" aria-live="polite">
+            <strong>+55 (41) 99823-5166</strong><span class="contact-action">Copiar celular</span>
+          </button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Kauã Almeida</span>
+      <a href="#topo">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
