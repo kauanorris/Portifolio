@@ -21,21 +21,26 @@
     <symbol id="icon-linkedin" viewBox="0 0 24 24">
       <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/>
     </symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24">
+      <rect x="6" y="2" width="12" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M10 5h4m-3 13h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
   </svg>
 
   <header class="site-header">
     <div class="wrap">
       <a class="logo" href="#topo" aria-label="Kauã Almeida">&lt;Kauã Almeida<span>/&gt;</span></a>
 
-      <nav class="site-nav" aria-label="Principal">
-        <a href="#sobre">Sobre</a>
-        <a class="nav-optional" href="#experiencias">Experiências</a>
-        <a class="nav-optional" href="#projetos">Projetos</a>
-        <a class="nav-optional" href="#stack">Tech Stack</a>
-        <a href="#contato">Contato</a>
+      <nav class="site-nav" aria-label="Navegação principal" data-i18n-aria="nav.aria">
+        <a href="#sobre" data-i18n="nav.about">Sobre</a>
+        <a class="nav-optional" href="#experiencias" data-i18n="nav.experience">Experiências</a>
+        <a class="nav-optional" href="#projetos" data-i18n="nav.projects">Projetos</a>
+        <a class="nav-optional" href="#stack" data-i18n="nav.stack">Tech Stack</a>
+        <a href="#contato" data-i18n="nav.contact">Contato</a>
         <a class="cv-link" href="curriculo.pdf" download>
-          <svg class="icon" aria-hidden="true"><use href="#icon-download"/></svg>cv
+          <svg class="icon" aria-hidden="true"><use href="#icon-download"/></svg><span data-i18n="hero.cv">cv</span>
         </a>
+        <button class="lang-toggle" type="button" id="lang-toggle" aria-label="Switch to English">EN</button>
       </nav>
     </div>
     <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -45,23 +50,23 @@
 
     <section class="hero">
       <div class="wrap">
-        <span class="hero-badge fade-up" style="--delay: .1s">disponível para novos projetos</span>
-        <p class="hero-greeting">&gt; hello_world</p>
+        <span class="hero-badge fade-up" style="--delay: .1s" data-i18n="hero.badge">disponível para novos projetos</span>
+        <p class="hero-greeting">&gt; Hello_world</p>
 
-        <h1 class="hero-title" aria-label="Kauã Almeida, Desenvolvedor Front-end">
+        <h1 class="hero-title" data-i18n-aria="hero.aria" aria-label="Kauã Almeida, Desenvolvedor Front-end">
           <span class="hero-name" id="hero-name" aria-hidden="true"></span>
-          <span class="hero-role">Desenvolvedor Front-end</span>
+          <span class="hero-role" data-i18n="hero.role">Desenvolvedor Front-end</span>
         </h1>
 
-        <p class="hero-description fade-up" style="--delay: 2.1s">
+        <p class="hero-description fade-up" style="--delay: 2.1s" data-i18n="hero.description">
           Transformo ideias em interfaces modernas, intuitivas e funcionais. Desenvolvendo experiências digitais com React, TypeScript e JavaScript.
         </p>
 
         <div class="hero-actions fade-up" style="--delay: 2.3s">
-          <a class="btn btn--primary" href="#projetos">ver_projetos()</a>
-          <a class="btn btn--outline" href="#contato">contato()</a>
+          <a class="btn btn--primary" href="#projetos" data-i18n="hero.projects">ver_projetos()</a>
+          <a class="btn btn--outline" href="#contato" data-i18n="hero.contact">contato()</a>
           <a class="btn btn--ghost" href="curriculo.pdf" download>
-            <svg class="icon" aria-hidden="true"><use href="#icon-download"/></svg>curriculo.pdf
+            <svg class="icon" aria-hidden="true"><use href="#icon-download"/></svg><span data-i18n="hero.resume">curriculo.pdf</span>
           </a>
         </div>
 
@@ -81,17 +86,17 @@
       <section class="about" id="sobre">
         <div class="about-heading">
           <p class="section-number">01.</p>
-          <h2 class="about-title">Sobre Mim</h2>
+          <h2 class="about-title" data-i18n="about.title">Sobre Mim</h2>
         </div>
 
         <div class="about-grid">
           <div class="about-text">
-            <p class="about-lead">
+            <p class="about-lead" data-i18n-html="about.lead">
               Sou formado em <b>Ciência da Computação</b>, com foco em
               <b>desenvolvimento Front-end</b>, e gosto de transformar ideias
               em interfaces digitais modernas, intuitivas e funcionais.
             </p>
-            <p>
+            <p data-i18n-html="about.description">
               Minha trajetória na tecnologia é movida pela curiosidade e pela
               vontade de criar soluções através da programação. Tenho experiência
               com o ecossistema <b>JavaScript</b>, utilizando tecnologias como
@@ -102,27 +107,27 @@
               gosto de desenhar, games, fotografia e aprender coisas novas.
             </p>
             <ul class="highlights">
-              <li>Desenvolvimento de interfaces com React</li>
-              <li>JavaScript, TypeScript, HTML e CSS</li>
-              <li>Design responsivo e experiência do usuário</li>
-              <li>Componentização e boas práticas de desenvolvimento</li>
+              <li data-i18n="about.highlight1">Desenvolvimento de interfaces com React</li>
+              <li data-i18n="about.highlight2">JavaScript, TypeScript, HTML e CSS</li>
+              <li data-i18n="about.highlight3">Design responsivo e experiência do usuário</li>
+              <li data-i18n="about.highlight4">Componentização e boas práticas de desenvolvimento</li>
             </ul>
           </div>
 
-        <div class="about-code" role="img" aria-label="Resumo profissional de Kauã Almeida, desenvolvedor Front-end formado em Ciência da Computação">
+        <div class="about-code" role="img" aria-label="Resumo profissional de Kauã Almeida, desenvolvedor Front-end formado em Ciência da Computação" data-i18n-aria="about.codeAria">
           <div class="code-bar">
             <span class="code-dot"></span><span class="code-dot"></span><span class="code-dot"></span>
-            <span class="code-filename">sobre.ts</span>
+            <span class="code-filename" data-i18n="about.codeFilename">sobre.ts</span>
           </div>
           <pre><code><span class="code-keyword">const</span> dev <span class="code-punct">=</span> <span class="code-punct">{</span>
-            <span class="code-key">nome</span><span class="code-punct">:</span> <span class="code-string">"Kauã Almeida"</span><span class="code-punct">,</span>
-            <span class="code-key">cargo</span><span class="code-punct">:</span> <span class="code-string">"Desenvolvedor Front-end"</span><span class="code-punct">,</span>
-            <span class="code-key">formacao</span><span class="code-punct">:</span> <span class="code-string">"Ciência da Computação"</span><span class="code-punct">,</span>
-            <span class="code-key">empresa</span><span class="code-punct">:</span> <span class="code-string">"TechNova Soluções"</span><span class="code-punct">,</span>
-            <span class="code-key">foco</span><span class="code-punct">: [</span>
+            <span class="code-key" data-i18n="about.codeName">nome</span><span class="code-punct">:</span> <span class="code-string">"Kauã Almeida"</span><span class="code-punct">,</span>
+            <span class="code-key" data-i18n="about.codeRole">cargo</span><span class="code-punct">:</span> <span class="code-string" data-i18n="about.codeRoleValue">"Desenvolvedor Front-end"</span><span class="code-punct">,</span>
+            <span class="code-key" data-i18n="about.codeEducation">formacao</span><span class="code-punct">:</span> <span class="code-string" data-i18n="about.codeEducationValue">"Ciência da Computação"</span><span class="code-punct">,</span>
+            <span class="code-key" data-i18n="about.codeCompany">empresa</span><span class="code-punct">:</span> <span class="code-string" data-i18n="about.codeCompanyValue">"TechNova Soluções"</span><span class="code-punct">,</span>
+            <span class="code-key" data-i18n="about.codeFocus">foco</span><span class="code-punct">: [</span>
               <span class="code-string">"Interfaces"</span><span class="code-punct">,</span>
-              <span class="code-string">"Experiência do usuário"</span><span class="code-punct">,</span>
-              <span class="code-string">"Design responsivo"</span>
+              <span class="code-string" data-i18n="about.codeUserExperience">"Experiência do usuário"</span><span class="code-punct">,</span>
+              <span class="code-string" data-i18n="about.codeResponsiveDesign">"Design responsivo"</span>
             <span class="code-punct">],</span>
             <span class="code-key">stack</span><span class="code-punct">: [</span>
               <span class="code-string">"React"</span><span class="code-punct">,</span>
@@ -131,10 +136,10 @@
               <span class="code-string">"HTML"</span><span class="code-punct">,</span>
               <span class="code-string">"CSS"</span>
             <span class="code-punct">],</span>
-            <span class="code-key">fora_do_codigo</span><span class="code-punct">: [</span>
-              <span class="code-string">"desenhos"</span><span class="code-punct">,</span>
+            <span class="code-key" data-i18n="about.codeOutsideWork">fora_do_codigo</span><span class="code-punct">: [</span>
+              <span class="code-string" data-i18n="about.codeDrawing">"desenhos"</span><span class="code-punct">,</span>
               <span class="code-string">"games"</span><span class="code-punct">,</span>
-              <span class="code-string">"fotografia"</span>
+              <span class="code-string" data-i18n="about.codePhotography">"fotografia"</span>
             <span class="code-punct">]</span>
           <span class="code-punct">}</span></code></pre>
         </div>
@@ -142,88 +147,88 @@
       </section>
 
       <section class="section" id="experiencias">
-        <h2 class="section-title"><span class="section-number">02.</span>Experiências</h2>
+        <h2 class="section-title"><span class="section-number">02.</span><span data-i18n="experience.title">Experiências</span></h2>
 
         <ol class="timeline">
           <li class="timeline-item">
             <time class="timeline-period">2026 – 2026</time>
             <div>
-              <h3 class="timeline-role">Estagiario Suporte Tecnico <small>Prefeitura Rio Branco do Sul</small></h3>
-              <p>Suporte técnico aos usuários em ambientes de TI, auxiliando na instalação, configuração e manutenção de equipamentos e softwares. Atuação no desenvolvimento e aprimoramento de painéis e interfaces Front-end. </p>
+              <h3 class="timeline-role"><span data-i18n="experience.role1">Estagiário de Suporte Técnico</span> <small>Prefeitura Rio Branco do Sul</small></h3>
+              <p data-i18n="experience.description1">Suporte técnico aos usuários em ambientes de TI, auxiliando na instalação, configuração e manutenção de equipamentos e softwares. Atuação no desenvolvimento e aprimoramento de painéis e interfaces Front-end.</p>
             </div>
           </li>
           <li class="timeline-item">
             <time class="timeline-period">2024 – 2025</time>
             <div>
-              <h3 class="timeline-role">Jovem Aprendiz <small>Grupo Boticario</small></h3>
-              <p>Execução de rotinas operacionais com alto nível de atenção aos detalhes e precisão nas tarefas e Conferência e distribuição de produtos.</p>
+              <h3 class="timeline-role"><span data-i18n="experience.role2">Jovem Aprendiz</span> <small>Grupo Boticario</small></h3>
+              <p data-i18n="experience.description2">Execução de rotinas operacionais com alto nível de atenção aos detalhes e precisão nas tarefas e Conferência e distribuição de produtos.</p>
             </div>
           </li>
         </ol>
       </section>
 
       <section class="section" id="projetos">
-        <h2 class="section-title"><span class="section-number">03.</span>Projetos</h2>
+        <h2 class="section-title"><span class="section-number">03.</span><span data-i18n="projects.title">Projetos</span></h2>
 
         <ul class="projects">
           <li class="project">
             <h3 class="project-name">Service Desk</h3>
-            <p>Plataforma de Service Desk para gerenciamento de chamados, monitoramento de máquinas e acesso remoto.</p>
+            <p data-i18n="projects.description1">Plataforma de Service Desk para gerenciamento de chamados, monitoramento de máquinas e acesso remoto.</p>
             <div class="project-stack">React, TypeScript, PostgreSQL, Python, Go</div>
           </li>
           <li class="project">
-            <h3 class="project-name">Calculadora Reforma</h3>
-            <p>Calculadora tributária para simulação de impostos e análise de cenários com base nas regras da Reforma Tributária.</p>
+            <h3 class="project-name" data-i18n="projects.name2">Calculadora Reforma</h3>
+            <p data-i18n="projects.description2">Calculadora tributária para simulação de impostos e análise de cenários com base nas regras da Reforma Tributária.</p>
             <div class="project-stack">React, TypeScript, Python</div>
           </li>
           <li class="project">
             <h3 class="project-name">WeatherNow</h3>
-            <p>Painel de previsão do tempo com busca por cidade e mapas interativos.</p>
+            <p data-i18n="projects.description3">Painel de previsão do tempo com busca por cidade e mapas interativos.</p>
             <div class="project-stack">JavaScript, API REST, CSS</div>
           </li>
           <li class="project">
             <h3 class="project-name">ShopLite</h3>
-            <p>E-commerce enxuto com carrinho, pagamentos e painel administrativo.</p>
+            <p data-i18n="projects.description4">E-commerce enxuto com carrinho, pagamentos e painel administrativo.</p>
             <div class="project-stack">React, Python, Django</div>
           </li>
         </ul>
       </section>
 
       <section class="section" id="stack">
-        <h2 class="section-title"><span class="section-number">04.</span>Tech Stack</h2>
+        <h2 class="section-title"><span class="section-number">04.</span><span data-i18n="stack.title">Tech Stack</span></h2>
 
         <dl class="stack">
           <div class="stack-group">
-            <dt>Linguagens</dt>
-            <dd><span>JavaScript</span><span>TypeScript</span><span>Python</span><span>Java</span><span>SQL</span><span>C</span><span>C#</span></dd>
+            <dt data-i18n="stack.languages">Linguagens</dt>
+            <dd><span>JavaScript</span><span>TypeScript</span><span>Python</span><span>Java</span><span>SQL</span><span>C</span><span>C#</span><span>Kotlin</span></dd>
           </div>
           <div class="stack-group">
-            <dt>Interface</dt>
+            <dt data-i18n="stack.frontend">Interface</dt>
             <dd><span>React</span><span>HTML</span><span>CSS</span><span>Tailwind</span><span>TypeScript</span></dd>
           </div>
           <div class="stack-group">
-            <dt>Servidor e dados</dt>
+            <dt data-i18n="stack.backend">Servidor e dados</dt>
             <dd><span>Node.js</span><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span></dd>
           </div>
           <div class="stack-group">
-            <dt>Ferramentas</dt>
+            <dt data-i18n="stack.tools">Ferramentas</dt>
             <dd><span>Git</span></dd>
           </div>
         </dl>
       </section>
 
       <section class="section" id="contato">
-        <h2 class="section-title"><span class="section-number">05.</span>Contato</h2>
+        <h2 class="section-title"><span class="section-number">05.</span><span data-i18n="contact.title">Contato</span></h2>
 
         <div class="contact">
           <a class="contact-link" href="https://www.linkedin.com/in/kauaalmeida" target="_blank" rel="noopener">
-            <strong>in/kauaalmeida</strong><span>LinkedIn</span>
+            <strong><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg>in/kauaalmeida</strong><span>LinkedIn</span>
           </a>
           <a class="contact-link" href="https://github.com/kauanorris" target="_blank" rel="noopener">
-            <strong>https://github.com/kauanorris</strong><span>GitHub</span>
+            <strong><svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>https://github.com/kauanorris</strong><span>GitHub</span>
           </a>
           <button class="contact-link" type="button" id="copy-phone" data-phone="+55 (41) 99823-5166" aria-live="polite">
-            <strong>+55 (41) 99823-5166</strong><span class="contact-action">Copiar celular</span>
+            <strong><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg>+55 (41) 99823-5166</strong><span class="contact-action" data-i18n="copy.idle">Copiar celular</span>
           </button>
         </div>
       </section>
@@ -233,8 +238,8 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <span>© 2026 Kauã Almeida</span>
-      <a href="#topo">Voltar ao topo</a>
+      <span>© 2027 Kauã Almeida</span>
+      <a href="#topo" data-i18n="footer.top">Voltar ao topo</a>
     </div>
   </footer>
 
